@@ -1,0 +1,16 @@
+{
+  "name": "su-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SU özel yapay zeka sohbet uygulaması",
+  "scripts": {
+    "build": "echo SU Android build"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
